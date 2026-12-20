@@ -191,17 +191,6 @@ BiRefNet Lite
   Files:
     studio-birefnet-lite-fp16.onnx  sha256 2290313b335cfdb867eefac47b46aa2b225793fc3deb4da8dbc86e71e9cff2d7
 
-ISNet (DIS) general
-  Made by: Xuebin Qin and co-authors; ONNX conversion by IMG.LY
-  Copyright Xuebin Qin and co-authors
-  Licence of the weights: Apache-2.0   Architecture: Apache-2.0
-  Original: https://github.com/xuebinqin/DIS
-  Changes: ONNX by IMG.LY (MIT); also converted to FP16 by Gs Studio.
-  Licence text: licenses/Apache-2.0.txt
-  Files:
-    studio-isnet.onnx  sha256 cc2c9f5c1751b9737cb81e708ff0c5e9542c2205daed22418a4fd2ab5d4c481a
-    studio-isnet-fp16.onnx  sha256 2eb4b5dda7ec41c617e59706e5aafa1f978c9a5f983d2518d9f0ae4d6eb04f20
-
 U-2-Netp
   Made by: Xuebin Qin and co-authors; ONNX by BritishWerewolf
   Copyright Xuebin Qin and co-authors
@@ -344,3 +333,19 @@ TransNetV2 (scene detection)
     transnetv2.onnx  sha256 c4d54a682bace32f25136ef83ca2c9d403e8f8193775efeb995172a0d95a8e0c
 
 Files written by MOVELIR itself: gs-cc.onnx, upscale-models.json, vfi-models-2.json, vfi-models.json.
+
+====================================================================================================
+HOSTED ONLY SO THAT VERSION 2.0.0 KEEPS DOWNLOADING - not used by newer versions
+====================================================================================================
+
+ISNet (DIS) general
+  Made by: Xuebin Qin and co-authors; ONNX conversion by IMG.LY
+  Copyright Xuebin Qin and co-authors
+  Licence of the weights: NOT STATED (only the code and evaluation metric are Apache-2.0)   Architecture: Apache-2.0
+  Original: https://github.com/xuebinqin/DIS
+  Changes: ONNX by IMG.LY (MIT); also converted to FP16 by Gs Studio.
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    studio-isnet-fp16.onnx
+    studio-isnet.onnx
+  Note: Removed from the app from 2.1.0: the authors license their code under Apache-2.0 but state no licence for the model weights, and public requests for permission (github.com/xuebinqin/DIS issues 150 and 151, checked 2026-12-20) are unanswered. The files stay on models-v1 only so that version 2.0.0 keeps downloading.

@@ -16,7 +16,6 @@ Swin2SR real-world x4 (BSRGAN PSNR): Copyright the Swin2SR authors. Apache-2.0. 
 4xRealWebPhoto v4 (DAT2): Copyright Philip Hofmann. CC-BY-4.0. https://huggingface.co/Phips/4xRealWebPhoto_v4_dat2 (https://creativecommons.org/licenses/by/4.0/). Changes: The author's own ONNX file, unchanged.
 4xNomosUni SPAN multijpg: Copyright Philip Hofmann. CC-BY-4.0. https://huggingface.co/Tomoali/4xNomosUni_span_multijpg-onnx (https://creativecommons.org/licenses/by/4.0/). Changes: ONNX conversion by Tomoali, used unchanged.
 BiRefNet Lite: Copyright (c) 2024 ZhengPeng. MIT. https://github.com/ZhengPeng7/BiRefNet
-ISNet (DIS) general: Copyright Xuebin Qin and co-authors. Apache-2.0. https://github.com/xuebinqin/DIS
 U-2-Netp: Copyright Xuebin Qin and co-authors. Apache-2.0. https://github.com/xuebinqin/U-2-Net
 SCUNet real-PSNR (colour): Copyright 2022 Kai Zhang. Apache-2.0. https://github.com/cszn/SCUNet
 MI-GAN 512: Copyright (c) 2024 Picsart AI Research (PAIR). MIT. https://github.com/Picsart-AI-Research/MI-GAN
@@ -28,3 +27,4 @@ Silero VAD (ONNX and ggml v6.2): Copyright (c) 2020-present Silero Team. MIT. ht
 Parakeet TDT 0.6B v3 (Q8_0 GGUF): Copyright NVIDIA Corporation. CC-BY-4.0. https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to GGUF and quantized to Q8_0 by cstr; downloaded from cstr's Hugging Face page, not re-hosted.
 Cohere Transcribe 2.0 and 2.0 Nano (GGUF): Copyright Cohere. Apache-2.0. https://huggingface.co/CohereLabs/cohere-transcribe-2.0
 TransNetV2 (scene detection): Copyright (c) 2020 Tomas Soucek. MIT. https://github.com/soCzech/TransNetV2
+ISNet (DIS) general: Copyright Xuebin Qin and co-authors. https://github.com/xuebinqin/DIS (files hosted for version 2.0.0 only)

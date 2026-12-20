@@ -1,20 +1,30 @@
-GSEDITS upscale models - ONNX conversions
+ATTRIBUTION
+====================================================================================================
 
-These files are ONNX conversions (fp16 and fp32) made by GSEDITS of upscaling models trained and published by
-Philip Hofmann (Phhofm), https://github.com/Phhofm/models and https://huggingface.co/Phips.
-The weights are unchanged apart from the format conversion. GSEDITS downloads them from this release and checks
-every file against its SHA-256 before use.
-
-Model                                       Licence     Original
-2xNomosUni_span_multijpg_ldl                CC-BY-4.0   https://huggingface.co/Phips/2xNomosUni_span_multijpg_ldl
-2xNomosUni_compact_otf_medium               CC-BY-4.0   https://huggingface.co/Phips/2xNomosUni_compact_otf_medium
-2xPublic_realplksr_dysample_layernorm_real  Apache-2.0  https://github.com/Phhofm/models/releases/tag/2xPublic_realplksr_dysample_layernorm_real
-4xBHI_realplksr_dysample_real               CC-BY-4.0   https://huggingface.co/Phips/4xBHI_realplksr_dysample_real
-4xNomosWebPhoto_RealPLKSR                   CC-BY-4.0   https://huggingface.co/Phips/4xNomosWebPhoto_RealPLKSR
-1xDeH264_realplksr                          CC-BY-4.0   https://huggingface.co/Phips/1xDeH264_realplksr
-1xgaterv3_r_restore                         CC-BY-4.0   https://github.com/Phhofm/models/releases/tag/1xgaterv3_r_restore
-1xgaterv3_r_sharpen                         CC-BY-4.0   https://github.com/Phhofm/models/releases/tag/1xgaterv3_r_sharpen
-
-Licences: CC-BY-4.0 https://creativecommons.org/licenses/by/4.0/ , Apache-2.0 https://www.apache.org/licenses/LICENSE-2.0
-Changes made: converted from PyTorch/safetensors (or the author's fp32 ONNX) to ONNX with dynamic height and width,
-and an fp16 copy of each.
+Practical-RIFE 4.6, 4.25, 4.25 lite, 4.26, 4.26 heavy: Copyright (c) 2021 hzwer. MIT. https://github.com/hzwer/Practical-RIFE
+InterpAny-Clearer DR-RIFE-pro: Copyright (c) 2023 Zhihang Zhong. MIT. https://github.com/zzh-tech/InterpAny-Clearer
+IFRNet and IFRNet-S (legacy, no longer used by the app): Copyright (c) 2022 Lingtong Kong. MIT. https://github.com/ltkong218/IFRNet
+EMA-VFI ours_t and ours_small_t (legacy, no longer used by the app): Copyright the EMA-VFI authors (MCG-NJU). Apache-2.0. https://github.com/MCG-NJU/EMA-VFI
+4x-ClearRealityV1 (SPAN): Copyright Kim2091. Apache-2.0. https://huggingface.co/Kim2091/ClearRealityV1
+2xPublic_realplksr_dysample_layernorm (real, real_nn, gan): Copyright Philip Hofmann. Apache-2.0. https://github.com/Phhofm/models/releases/tag/2xPublic_realplksr_dysample_layernorm_real
+2x_TNERVE_perceptual_OTF (T-NERVE): Copyright Philip Hofmann. Apache-2.0. https://huggingface.co/Phips/T-NERVE
+1xDeH264 RealPLKSR: Copyright Philip Hofmann. CC-BY-4.0. https://huggingface.co/Phips/1xDeH264_realplksr (https://creativecommons.org/licenses/by/4.0/). Changes: Converted by Gs Studio to ONNX (FP32 and FP16).
+1xgaterv3_r_restore and 1xgaterv3_r_sharpen: Weights Copyright Philip Hofmann; GaterV3 Copyright (c) 2025 umzi. CC-BY-4.0. https://github.com/Phhofm/models/releases/tag/1xgaterv3_r_restore (https://creativecommons.org/licenses/by/4.0/). Changes: The authors' ONNX, also converted by Gs Studio to FP16.
+2xNomosUni SPAN multijpg LDL, 2xNomosUni Compact OTF medium, 4xNomosWebPhoto RealPLKSR, 4xBHI RealPLKSR DySample real (legacy): Copyright Philip Hofmann. CC-BY-4.0. https://huggingface.co/Phips (https://creativecommons.org/licenses/by/4.0/). Changes: Converted by Gs Studio to ONNX (FP32 and FP16).
+Real-CUGAN Pro v3 (conservative, no-denoise, denoise 3x; 2x and 3x): Copyright (c) 2022 bilibili. MIT. https://github.com/bilibili/ailab/tree/main/Real-CUGAN
+Swin2SR real-world x4 (BSRGAN PSNR): Copyright the Swin2SR authors. Apache-2.0. https://github.com/mv-lab/swin2sr
+4xRealWebPhoto v4 (DAT2): Copyright Philip Hofmann. CC-BY-4.0. https://huggingface.co/Phips/4xRealWebPhoto_v4_dat2 (https://creativecommons.org/licenses/by/4.0/). Changes: The author's own ONNX file, unchanged.
+4xNomosUni SPAN multijpg: Copyright Philip Hofmann. CC-BY-4.0. https://huggingface.co/Tomoali/4xNomosUni_span_multijpg-onnx (https://creativecommons.org/licenses/by/4.0/). Changes: ONNX conversion by Tomoali, used unchanged.
+BiRefNet Lite: Copyright (c) 2024 ZhengPeng. MIT. https://github.com/ZhengPeng7/BiRefNet
+U-2-Netp: Copyright Xuebin Qin and co-authors. Apache-2.0. https://github.com/xuebinqin/U-2-Net
+SCUNet real-PSNR (colour): Copyright 2022 Kai Zhang. Apache-2.0. https://github.com/cszn/SCUNet
+MI-GAN 512: Copyright (c) 2024 Picsart AI Research (PAIR). MIT. https://github.com/Picsart-AI-Research/MI-GAN
+Beat This! (small0, final0) and its log-mel front end: Copyright (c) 2024 Institute of Computational Perception, JKU Linz, Austria. MIT. https://github.com/CPJKU/beat_this
+AudioSR basic (legacy, removed from the app on 12 Dec 2026): Copyright Haohe Liu. Apache-2.0. https://github.com/haoheliu/versatile_audio_super_resolution
+Whisper small and medium (ONNX): Copyright (c) 2022 OpenAI. Apache-2.0. https://github.com/openai/whisper
+Omnilingual ASR CTC 300M forced aligner: Copyright 2025 (c) Meta Platforms, Inc. and affiliates. Apache-2.0. https://github.com/facebookresearch/omnilingual-asr
+Silero VAD (ONNX and ggml v6.2): Copyright (c) 2020-present Silero Team. MIT. https://github.com/snakers4/silero-vad
+Parakeet TDT 0.6B v3 (Q8_0 GGUF): Copyright NVIDIA Corporation. CC-BY-4.0. https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3 (https://creativecommons.org/licenses/by/4.0/). Changes: Converted to GGUF and quantized to Q8_0 by cstr; downloaded from cstr's Hugging Face page, not re-hosted.
+Cohere Transcribe 2.0 and 2.0 Nano (GGUF): Copyright Cohere. Apache-2.0. https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+TransNetV2 (scene detection): Copyright (c) 2020 Tomas Soucek. MIT. https://github.com/soCzech/TransNetV2
+ISNet (DIS) general: Copyright Xuebin Qin and co-authors. https://github.com/xuebinqin/DIS (files hosted for version 2.0.0 only)

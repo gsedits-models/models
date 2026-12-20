@@ -1,0 +1,346 @@
+MODEL LICENCES - files on github.com/gsedits-models/models (release models-v1)
+====================================================================================================
+
+Each file below belongs to its own author and stays under that author's licence. No single licence covers this release.
+MOVELIR (formerly Gs Studio) converted many of them to ONNX; converting a model does not make it MOVELIR's work.
+None of the authors endorses MOVELIR. Licences checked on 2026-12-20.
+
+Practical-RIFE 4.6, 4.25, 4.25 lite, 4.26, 4.26 heavy
+  Made by: Zhewei Huang (hzwer)
+  Copyright (c) 2021 hzwer
+  Licence of the weights: MIT   Architecture: MIT
+  Original: https://github.com/hzwer/Practical-RIFE
+  Changes: Converted by Gs Studio from the author's PyTorch checkpoints to ONNX (FP16 convolutions, FP32 flow and warping); model code adapted from vs-rife (MIT, Copyright (c) 2021 HolyWu).
+  Licence text: licenses/Practical-RIFE.txt, licenses/vs-rife.txt
+  Files:
+    core-rife426.onnx  sha256 318c0d5d307aa965dcdec4d88c3c3c4f5fe5c0190fe86e4a39eb700a475ccbce
+    flash-rife46.onnx  sha256 d19a78faff601a6f6aa48b84ef6541763d9aff6d7b114022681a48507e5798c2
+    lumen-rife426heavy.onnx  sha256 3a08c29ed11c204ba6a95b716f5a5c472811fb0f15f28ed53c66136fc5ab6f7e
+    core-rife425.onnx
+    core-rife425lite.onnx
+
+InterpAny-Clearer DR-RIFE-pro
+  Made by: Zhihang Zhong and co-authors
+  Copyright (c) 2023 Zhihang Zhong
+  Licence of the weights: MIT   Architecture: MIT
+  Original: https://github.com/zzh-tech/InterpAny-Clearer
+  Changes: Converted by Gs Studio from the authors' checkpoint (flownet_sdi.pkl) to ONNX. Only the RIFE variant is used; the IFRNet/AMT variants of that repository are CC BY-NC 4.0 and are NOT used.
+  Licence text: licenses/InterpAny-Clearer.txt
+  Files:
+    nano-drrifepro.onnx  sha256 5977d75e588c7f2593571fc6872904e4861e12f83a754e70f20772091a09b262
+
+IFRNet and IFRNet-S (legacy, no longer used by the app)
+  Made by: Lingtong Kong and co-authors
+  Copyright (c) 2022 Lingtong Kong
+  Licence of the weights: MIT   Architecture: MIT
+  Original: https://github.com/ltkong218/IFRNet
+  Changes: Converted by Gs Studio from the authors' GoPro checkpoints to ONNX.
+  Licence text: licenses/IFRNet.txt
+  Files:
+    flash-ifrnet.onnx
+    flash-ifrnet_s.onnx
+
+EMA-VFI ours_t and ours_small_t (legacy, no longer used by the app)
+  Made by: Guozhen Zhang and co-authors (MCG-NJU)
+  Copyright the EMA-VFI authors (MCG-NJU)
+  Licence of the weights: Apache-2.0   Architecture: Apache-2.0
+  Original: https://github.com/MCG-NJU/EMA-VFI
+  Changes: Converted by Gs Studio from the authors' checkpoints to ONNX (also TensorRT-friendly variants).
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    lumen-ours_small_t.onnx
+    lumen-ours_small_t.trt.onnx
+    lumen-ours_t.onnx
+    lumen-ours_t.trt.onnx
+
+4x-ClearRealityV1 (SPAN)
+  Made by: Kim2091
+  Copyright Kim2091
+  Licence of the weights: Apache-2.0   Architecture: Apache-2.0 (SPAN)
+  Original: https://huggingface.co/Kim2091/ClearRealityV1
+  Changes: Exported by Gs Studio from the official .safetensors to ONNX (FP32); training-time convolution branches folded into single convolutions (mathematically equal).
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    4x-ClearRealityV1-fp32.onnx  sha256 f6d2a434dc03cedb74105a0aeca8d4ee90c53c166fff98052238041aa256542e
+
+2xPublic_realplksr_dysample_layernorm (real, real_nn, gan)
+  Made by: Philip Hofmann (Phhofm / Phips)
+  Copyright Philip Hofmann
+  Licence of the weights: Apache-2.0   Architecture: RealPLKSR (as published with the weights)
+  Original: https://github.com/Phhofm/models/releases/tag/2xPublic_realplksr_dysample_layernorm_real
+  Changes: Exported by Gs Studio from the official .safetensors to ONNX in FP32, FP16 and mixed FP16 (LayerNorm and DySample kept FP32); output clamped to 0..1.
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    gen-real-fp16.onnx  sha256 cd67ce8d26fae4a39b0bbc886a7574e42788daa076a74e4c00edb9044f3d1c0a
+    gen-real-fp32.onnx  sha256 503e91eef0fdf643246cffaa04f6344701b98280c12064eb078aae2bd4eaee90
+    gen-real-mixed16.onnx  sha256 634fc751f20d2afc45141457469a0767d56ac24bef4744e2af25e66cff2f1e39
+    gen-gan-fp16.onnx
+    gen-gan-fp32.onnx
+    gen-real-nn-fp32.onnx
+    gen-real-nn.onnx
+
+2x_TNERVE_perceptual_OTF (T-NERVE)
+  Made by: Philip Hofmann (Phips)
+  Copyright Philip Hofmann
+  Licence of the weights: Apache-2.0   Architecture: Apache-2.0 (NERVE)
+  Original: https://huggingface.co/Phips/T-NERVE
+  Changes: The author's own ONNX file, unchanged.
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    2x_TNERVE_perceptual_OTF_dynamic_op20.onnx  sha256 9603f6a29c6e2625acb4e28ba6075ecd28836493a33e2d111b7d27c1ca7dddd4
+
+1xDeH264 RealPLKSR
+  Made by: Philip Hofmann (Phips)
+  Copyright Philip Hofmann
+  Licence of the weights: CC-BY-4.0   Architecture: RealPLKSR
+  Original: https://huggingface.co/Phips/1xDeH264_realplksr
+  Changes: Converted by Gs Studio to ONNX (FP32 and FP16).
+  Licence text: licenses/CC-BY-4.0.txt
+  Files:
+    1xDeH264_realplksr-fp32.onnx  sha256 2e78e34769a76622c1065b882f0c4b9d546442ee3107962885028ba5cd538430
+    1xDeH264_realplksr.onnx  sha256 16fe84a46c6dc89ee0ab9a8e78e5839797c6acf083e26867f61ae34ba3f5c65a
+
+1xgaterv3_r_restore and 1xgaterv3_r_sharpen
+  Made by: Weights: Philip Hofmann. Architecture: umzi2
+  Weights Copyright Philip Hofmann; GaterV3 Copyright (c) 2025 umzi
+  Licence of the weights: CC-BY-4.0   Architecture: MIT
+  Original: https://github.com/Phhofm/models/releases/tag/1xgaterv3_r_restore
+  Changes: The authors' ONNX, also converted by Gs Studio to FP16.
+  Licence text: licenses/CC-BY-4.0.txt, licenses/GaterV3.txt
+  Files:
+    gen-restore.onnx  sha256 b17741a691398164d7a202546c36cef2af5187d5bfcd30bb38e3eb21a825d6ab
+    gen-sharpen.onnx  sha256 0f33614316af903875af09ea806ee5d50e07903f9923efa7b90c94932ccea4e1
+    1xgaterv3_r_restore-fp32.onnx  sha256 6653528b62fe763403e18fa33a21c28755b27006e15d6be4b2c2c56c7ca4d27b
+    1xgaterv3_r_restore.onnx  sha256 b17741a691398164d7a202546c36cef2af5187d5bfcd30bb38e3eb21a825d6ab
+    1xgaterv3_r_sharpen-fp32.onnx  sha256 0469586f39e75b5c18fd0b501f81612c334e10f2558b27ffe5f13fa6de78ce44
+    1xgaterv3_r_sharpen.onnx  sha256 0f33614316af903875af09ea806ee5d50e07903f9923efa7b90c94932ccea4e1
+
+2xNomosUni SPAN multijpg LDL, 2xNomosUni Compact OTF medium, 4xNomosWebPhoto RealPLKSR, 4xBHI RealPLKSR DySample real (legacy)
+  Made by: Philip Hofmann (Phips)
+  Copyright Philip Hofmann
+  Licence of the weights: CC-BY-4.0   Architecture: SPAN / Compact / RealPLKSR
+  Original: https://huggingface.co/Phips
+  Changes: Converted by Gs Studio to ONNX (FP32 and FP16).
+  Licence text: licenses/CC-BY-4.0.txt
+  Files:
+    2xNomosUni_compact_otf_medium-fp32.onnx
+    2xNomosUni_compact_otf_medium.onnx
+    2xNomosUni_span_multijpg_ldl-fp32.onnx
+    2xNomosUni_span_multijpg_ldl.onnx
+    4xNomosWebPhoto_RealPLKSR-fp32.onnx
+    4xNomosWebPhoto_RealPLKSR.onnx
+
+Real-CUGAN Pro v3 (conservative, no-denoise, denoise 3x; 2x and 3x)
+  Made by: bilibili AI Lab
+  Copyright (c) 2022 bilibili
+  Licence of the weights: MIT   Architecture: MIT
+  Original: https://github.com/bilibili/ailab/tree/main/Real-CUGAN
+  Changes: Converted by Gs Studio from the official weights_pro checkpoints to ONNX (FP16 and FP32); input mapping and output clamp added in the graph.
+  Licence text: licenses/Real-CUGAN.txt
+  Files:
+    go-conservative-2x-fp32.onnx  sha256 7a664664e67ec53bcb6f866949d56db58ecd7bf3ddacb25f6ddbc13a3d1a397f
+    go-conservative-2x.onnx  sha256 93e48343ba3865dc2518b302bbd6a302fe484d38ecb046372c3f1b3f0ef7012c
+    go-conservative-3x-fp32.onnx  sha256 1ff21212a2337832a387dfa88de5f989ce36b5def2d971cc7102c30943b0a595
+    go-conservative-3x.onnx  sha256 697aebcd9eb029ab5b6bf971470c2e01cd5a69d30c0c0f715864560c7e100b82
+    go-denoise3x-2x-fp32.onnx  sha256 1dc93f8258a3024dfaf46abaf157d06a7e66aae72a36a413b1ea380b1b394149
+    go-denoise3x-2x.onnx  sha256 d05e030225ce6c6f26e354be3a97a0232d50d91b5a1f72f49579e5ad2969be64
+    go-denoise3x-3x-fp32.onnx  sha256 73cba14f067041a2e4e3373efac06c85e919f15f367135e9bc13b2e8900bd0d4
+    go-denoise3x-3x.onnx  sha256 f2e493b94adb8346f7fdd8945bcf2093897a213d4c8dac88a58871a51763ffd5
+    go-nodenoise-2x-fp32.onnx  sha256 0d282b48a3f3da886d25f9a0c0661dae2832583b9ae86de7857eea5e6b5bfd11
+    go-nodenoise-2x.onnx  sha256 53479ad61800017835e7f34b272c5b1ea2690897c07af09704d35607f81de39f
+    go-nodenoise-3x-fp32.onnx  sha256 79beb6546b03f7bed65be8d2df617debd7371953dad24c01849e0e00a2c9af3f
+    go-nodenoise-3x.onnx  sha256 a53c67755d35257c2bbc28a1eb704d6f33b05a6ce8c8945f7f576c1b633ca253
+
+Swin2SR real-world x4 (BSRGAN PSNR)
+  Made by: Marcos V. Conde, Ui-Jin Choi, Maxime Burchi, Radu Timofte; ONNX by onnx-community
+  Copyright the Swin2SR authors
+  Licence of the weights: Apache-2.0   Architecture: Apache-2.0
+  Original: https://github.com/mv-lab/swin2sr
+  Changes: ONNX conversion by onnx-community, used unchanged.
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    studio-swin2sr-x4.onnx  sha256 987d88b356554161cbb8f67b7a8f4162cad6dc147839c344e3d5142140f25d6f
+
+4xRealWebPhoto v4 (DAT2)
+  Made by: Philip Hofmann (Phips)
+  Copyright Philip Hofmann
+  Licence of the weights: CC-BY-4.0   Architecture: DAT (Apache-2.0)
+  Original: https://huggingface.co/Phips/4xRealWebPhoto_v4_dat2
+  Changes: The author's own ONNX file, unchanged.
+  Licence text: licenses/CC-BY-4.0.txt
+  Files:
+    studio-dat2-webphoto-4x.onnx  sha256 a9a3a9099e0108b793556ed9cf2123a61a727bbc611dd8d93475f7144596589e
+
+4xNomosUni SPAN multijpg
+  Made by: Philip Hofmann (Phips); ONNX conversion by Tomoali
+  Copyright Philip Hofmann
+  Licence of the weights: CC-BY-4.0   Architecture: SPAN
+  Original: https://huggingface.co/Tomoali/4xNomosUni_span_multijpg-onnx
+  Changes: ONNX conversion by Tomoali, used unchanged.
+  Licence text: licenses/CC-BY-4.0.txt
+  Files:
+    studio-span-4x-256.onnx  sha256 40d69000af0139f1b0fef058b187e11badcc8bf2dcb904fe0112fef289901778
+
+BiRefNet Lite
+  Made by: Peng Zheng and co-authors; WebGPU ONNX by wonfy
+  Copyright (c) 2024 ZhengPeng
+  Licence of the weights: MIT   Architecture: MIT
+  Original: https://github.com/ZhengPeng7/BiRefNet
+  Changes: ONNX by wonfy (MIT); converted to FP16 by Gs Studio.
+  Licence text: licenses/BiRefNet.txt
+  Files:
+    studio-birefnet-lite-fp16.onnx  sha256 2290313b335cfdb867eefac47b46aa2b225793fc3deb4da8dbc86e71e9cff2d7
+
+ISNet (DIS) general
+  Made by: Xuebin Qin and co-authors; ONNX conversion by IMG.LY
+  Copyright Xuebin Qin and co-authors
+  Licence of the weights: Apache-2.0   Architecture: Apache-2.0
+  Original: https://github.com/xuebinqin/DIS
+  Changes: ONNX by IMG.LY (MIT); also converted to FP16 by Gs Studio.
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    studio-isnet.onnx  sha256 cc2c9f5c1751b9737cb81e708ff0c5e9542c2205daed22418a4fd2ab5d4c481a
+    studio-isnet-fp16.onnx  sha256 2eb4b5dda7ec41c617e59706e5aafa1f978c9a5f983d2518d9f0ae4d6eb04f20
+
+U-2-Netp
+  Made by: Xuebin Qin and co-authors; ONNX by BritishWerewolf
+  Copyright Xuebin Qin and co-authors
+  Licence of the weights: Apache-2.0   Architecture: Apache-2.0
+  Original: https://github.com/xuebinqin/U-2-Net
+  Changes: ONNX by BritishWerewolf, used unchanged.
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    studio-u2netp.onnx  sha256 309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8
+
+SCUNet real-PSNR (colour)
+  Made by: Kai Zhang and co-authors; ONNX by Heliosoph
+  Copyright 2022 Kai Zhang
+  Licence of the weights: Apache-2.0   Architecture: Apache-2.0
+  Original: https://github.com/cszn/SCUNet
+  Changes: ONNX by Heliosoph, used unchanged.
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    scunet_color_real_psnr.onnx  sha256 231be201ab413dbc999d7951caa9844846b93a12a40a41e037d6b5888ed4e88c
+    scunet_color_real_psnr.onnx.data  sha256 98825ea1210b641c71e5f052f582c70c49fd44b35387ebe2c034268c17df3feb
+
+MI-GAN 512
+  Made by: Picsart AI Research (PAIR)
+  Copyright (c) 2024 Picsart AI Research (PAIR)
+  Licence of the weights: MIT   Architecture: MIT
+  Original: https://github.com/Picsart-AI-Research/MI-GAN
+  Changes: ONNX, used as published.
+  Licence text: licenses/MI-GAN-weights.txt, licenses/MI-GAN.txt
+  Files:
+    studio-migan-512.onnx  sha256 593eba0b7e04730f1b61c0a3cbca68d97d8d6a7ff5c6a44a7b9d7fcd880fc5ae
+
+Beat This! (small0, final0) and its log-mel front end
+  Made by: Institute of Computational Perception, JKU Linz
+  Copyright (c) 2024 Institute of Computational Perception, JKU Linz, Austria
+  Licence of the weights: MIT   Architecture: MIT
+  Original: https://github.com/CPJKU/beat_this
+  Changes: Converted by Gs Studio to ONNX.
+  Licence text: licenses/Beat-This.txt
+  Files:
+    logmel.onnx  sha256 f5afa499f5a42b05ea89a214561170cd4b76f92d67d3227f7c9833e8d79bbb43
+    beat_this_small0.onnx  sha256 53fda6e96afae7f44d898fa5f020272eda967a92839306bf7a3d0898fb8a0d9a
+    beat_this_final0.onnx  sha256 a7e2c68b27f9db6a73416017f784ea8551a01373f4955a98db018827760c4a14
+
+AudioSR basic (legacy, removed from the app on 12 Dec 2026)
+  Made by: Haohe Liu and co-authors
+  Copyright Haohe Liu
+  Licence of the weights: Apache-2.0   Architecture: MIT
+  Original: https://github.com/haoheliu/versatile_audio_super_resolution
+  Changes: Reduced by Gs Studio to the parts the app used (slim safetensors, FP16 UNet), split into two parts for upload.
+  Licence text: licenses/Apache-2.0.txt, licenses/AudioSR.txt
+  Files:
+    audiosr_basic-8a3506b9619ed324-slim2.safetensors
+
+Whisper small and medium (ONNX)
+  Made by: OpenAI; ONNX by onnx-community
+  Copyright (c) 2022 OpenAI
+  Licence of the weights: Apache-2.0   Architecture: MIT
+  Original: https://github.com/openai/whisper
+  Changes: ONNX by onnx-community (partly quantized), used unchanged; tokenizer and config files from the same repositories.
+  Licence text: licenses/Whisper.txt, licenses/Apache-2.0.txt
+  Files:
+    captions-small-config.json  sha256 457854d452f17661e197d74aee12b8e74fb75ba30ebfaa7426d0d61ea1e08a18
+    captions-small-generation_config.json  sha256 f538b28220c6a6d6f1af1458d4141cacb4ef4963df3de98a19490440c412ddf0
+    captions-small-preprocessor_config.json  sha256 a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d
+    captions-small-tokenizer.json  sha256 27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566
+    captions-small-tokenizer_config.json  sha256 2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce
+    captions-small-added_tokens.json  sha256 9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1
+    captions-small-special_tokens_map.json  sha256 e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691
+    captions-small-normalizer.json  sha256 bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd
+    captions-small-vocab.json  sha256 50d6a919f0a0601d56a04eb583c780d18553aa388254ba3158eb6a00f13e2c1a
+    captions-small-merges.txt  sha256 2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6
+    captions-small-onnx-encoder_model_fp16.onnx  sha256 5549cd8666ff4b694ceb128bfa48b95bdcceec29075cf2c2212f90002cc058de
+    captions-small-onnx-decoder_model_merged_q4.onnx  sha256 795c61b344576719c2b249cc9911c78b4cc552c8c6a5407be21a3380a0791b13
+    captions-small-onnx-encoder_model_quantized.onnx  sha256 a43a83f3c5361cd591cfa7c36f14b43cf7cb22f47a415cc14a8d557be800fa92
+    captions-small-onnx-decoder_model_merged_quantized.onnx  sha256 ec07c3cbb64172c39791e26ee870a65ac22b458c36722bfe2776b3dbf741e0c9
+    captions-medium-config.json  sha256 6f05735b8279a8eaadf51b276909151687cb94dc6d1eb2a32e6e9bfd36ea1c49
+    captions-medium-generation_config.json  sha256 060a0ba092ee90ee7124d00c00376ded564e6e4edf3f2c4a19a1a35076a1b91c
+    captions-medium-preprocessor_config.json  sha256 a6a76d28c93edb273669eb9e0b0636a2bddbb1272c3261e47b7ca6dfdbac1b8d
+    captions-medium-tokenizer.json  sha256 7b469ff15eb7816315aa45eec391f5943d639b9d73d110f5c003df5192fd54e3
+    captions-medium-tokenizer_config.json  sha256 21a4fc0483c14b87f4e0bbc177a9a357479bfa7c95aaf21ad53d71e9c5afafb9
+    captions-medium-added_tokens.json  sha256 9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1
+    captions-medium-special_tokens_map.json  sha256 e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691
+    captions-medium-normalizer.json  sha256 bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd
+    captions-medium-vocab.json  sha256 50d6a919f0a0601d56a04eb583c780d18553aa388254ba3158eb6a00f13e2c1a
+    captions-medium-merges.txt  sha256 2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6
+    captions-medium-onnx-encoder_model_fp16.onnx  sha256 484945b595277c996a752ede76f7c46af79c701757692120521e3f46bc6d94e4
+    captions-medium-onnx-decoder_model_merged_q4.onnx  sha256 ddd9200a8e1045a8432467e685632075fda1fca9cede9014e9556169b615bde5
+
+Omnilingual ASR CTC 300M forced aligner
+  Made by: Meta Platforms, Inc.; forced-aligner ONNX by Cis-Labs
+  Copyright 2025 (c) Meta Platforms, Inc. and affiliates
+  Licence of the weights: Apache-2.0   Architecture: Apache-2.0
+  Original: https://github.com/facebookresearch/omnilingual-asr
+  Changes: ONNX (8-bit) by Cis-Labs, used unchanged.
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    captions-omniasr_ctc_300m_aligner_q8.onnx  sha256 d71a6b19e0a5300682653028bb20552984ca96f23a0b827a641e6b88a4468716
+    captions-omniasr_ctc_300m_aligner_vocab.json  sha256 13692bf30ce4491ff583b72b469a4ee7f6196d5c286136f7f7024dbbd9e44b7c
+
+Silero VAD (ONNX and ggml v6.2)
+  Made by: Silero Team; ggml file by ggml-org
+  Copyright (c) 2020-present Silero Team
+  Licence of the weights: MIT   Architecture: MIT
+  Original: https://github.com/snakers4/silero-vad
+  Changes: ONNX as published; ggml conversion by ggml-org.
+  Licence text: licenses/Silero-VAD.txt
+  Files:
+    captions-silero_vad.onnx  sha256 f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31
+    ggml-silero-v6.2.0.bin  sha256 2aa269b785eeb53a82983a20501ddf7c1d9c48e33ab63a41391ac6c9f7fb6987
+
+Parakeet TDT 0.6B v3 (Q8_0 GGUF)
+  Made by: NVIDIA (NeMo team); GGUF by cstr
+  Copyright NVIDIA Corporation
+  Licence of the weights: CC-BY-4.0   Architecture: CC-BY-4.0
+  Original: https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+  Changes: Converted to GGUF and quantized to Q8_0 by cstr; downloaded from cstr's Hugging Face page, not re-hosted.
+  Licence text: licenses/CC-BY-4.0.txt
+  Files:
+    parakeet-tdt-0.6b-v3-q8_0.gguf  sha256 300de963db10e991a8c3c1674000245546f2e99d396f860aecbde2dd0534e43f
+
+Cohere Transcribe 2.0 and 2.0 Nano (GGUF)
+  Made by: Cohere Labs; GGUF by cstr
+  Copyright Cohere
+  Licence of the weights: Apache-2.0   Architecture: Apache-2.0
+  Original: https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+  Changes: Converted to GGUF (F16, Q8_0) by cstr; downloaded from cstr's Hugging Face pages, not re-hosted.
+  Licence text: licenses/Apache-2.0.txt
+  Files:
+    cohere-transcribe-2-nano-f16.gguf  sha256 c3dca05556a881d37d9af2aeeb0b0fe90b2c11be9fda668369522524887f824c
+    cohere-transcribe-2-q8_0.gguf  sha256 4f9e7fa9b5af1f4f993d6984f2218ffa38502a8578dc821f99aecefbea561820
+
+TransNetV2 (scene detection)
+  Made by: Tomas Soucek and Jakub Lokoc
+  Copyright (c) 2020 Tomas Soucek
+  Licence of the weights: MIT   Architecture: MIT
+  Original: https://github.com/soCzech/TransNetV2
+  Changes: Converted to ONNX; ships inside the installer.
+  Licence text: licenses/TransNetV2.txt
+  Files:
+    transnetv2.onnx  sha256 c4d54a682bace32f25136ef83ca2c9d403e8f8193775efeb995172a0d95a8e0c
+
+Files written by MOVELIR itself: gs-cc.onnx, upscale-models.json, vfi-models-2.json, vfi-models.json.

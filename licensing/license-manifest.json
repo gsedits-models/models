@@ -1400,7 +1400,7 @@
   },
   {
    "file": "gs-cc.onnx",
-   "sha256": "814b907ed97c3fccda35b5d1d33e2b8962bbceee6fa7a021957d263b48888076",
+   "sha256": "f8e63f65d6460d8c96d8bbed73119723eeadbc699b38450b5c6d9a11b8c32e29",
    "bytes": null,
    "model": "Gs-CC colour model (Smart CC)",
    "author": "Gs Studio (MOVELIR). Network design follows SVDLUT by Wontae Kim, Keuntek Lee and Nam Ik Cho",
